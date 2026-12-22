@@ -26,33 +26,58 @@ SKT 현업자와의 멘토링에서 발표자와 검토자에게 리허설을 �
 
 제안요청서와 제안서, 발표 자료에서 고객의 평가 기준과 제안의 강점을 추출합니다. 발표자는 각 강점이 고객에게 중요한 이유와 근거를 검토하고, 발표에서 강조할 메시지를 선택합니다.
 
+<details>
+<summary>화면 보기</summary>
+
 ![제안의 강점과 고객에게 중요한 이유를 정리한 제안 전략 화면](https://raw.githubusercontent.com/Pitch-Pulse/.github/main/profile/assets/01-strategy.png)
+
+</details>
 
 ### 02. 실시간 리허설 코칭
 
 슬라이드와 카메라 화면, 경과 시간을 한 화면에서 확인하며 발표를 연습합니다. 말이 빨라지거나 시선이 한쪽에 머물면 실시간 피드백을 보고 발표 중에 바로 조절할 수 있습니다.
 
+<details>
+<summary>화면 보기</summary>
+
 ![슬라이드 옆에 경과 시간과 발표자 영상, 발표 대본이 표시된 리허설 화면](https://raw.githubusercontent.com/Pitch-Pulse/.github/main/profile/assets/02-rehearsal.png)
+
+</details>
 
 ### 03. AI 모의 질의응답
 
 AI가 제안 자료에서 예상 질문을 만들고, 리허설에서 실제로 설명한 내용을 반영해 질문을 다듬습니다. 발표자는 심사위원의 질문을 음성으로 듣고, 관련 슬라이드를 보며 제한 시간 안에 답변합니다.
 
+<details>
+<summary>화면 보기</summary>
+
 ![심사위원의 질문과 관련 슬라이드, 답변 준비 시간을 보여 주는 질의응답 화면](https://raw.githubusercontent.com/Pitch-Pulse/.github/main/profile/assets/03-qa.png)
+
+</details>
 
 ### 04. 발표 분석 리포트
 
 리포트에서 핵심 메시지가 실제 발표에 반영됐는지, 발표자가 인용한 수치가 자료와 일치하는지 확인합니다. 발화 속도와 시선이 시간에 따라 어떻게 달라졌는지도 살펴보고 다음 리허설에서 개선할 부분을 정합니다.
 
+<details>
+<summary>화면 보기</summary>
+
 ![발화 속도와 정면 시선 비율의 구간별 변화 및 코칭 의견을 담은 상세 리포트](https://raw.githubusercontent.com/Pitch-Pulse/.github/main/profile/assets/04-report.png)
+
+</details>
 
 ### 05. 구간별 팀 피드백
 
 검토자는 녹화 영상과 시간대별 발화 기록을 함께 보며 특정 문장에 댓글을 남깁니다. 발표자는 해당 구간을 다시 재생하고 답글로 팀원과 수정 방향을 논의합니다.
 
+<details>
+<summary>화면 보기</summary>
+
 ![녹화 영상 아래에 구간별 발화 기록과 댓글 버튼이 표시된 리허설 검토 화면](https://raw.githubusercontent.com/Pitch-Pulse/.github/main/profile/assets/05-review.png)
 
 [발화별 댓글 표시 예시 보기](https://raw.githubusercontent.com/Pitch-Pulse/.github/main/profile/assets/comments.png)
+
+</details>
 
 ## System Architecture
 
